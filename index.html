@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Job Notification Tracker · KodNest Premium Build System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="kn-body">
+    <!-- Top Bar -->
+    <header class="kn-topbar">
+      <div class="kn-topbar__section kn-topbar__section--left">
+        <span class="kn-topbar__product">Job Notification Tracker</span>
+      </div>
+      <div class="kn-topbar__section kn-topbar__section--center">
+        <nav class="kn-nav" aria-label="Primary">
+          <button
+            class="kn-nav__toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <ul class="kn-nav__list">
+            <li class="kn-nav__item">
+              <a
+                href="#/dashboard"
+                class="kn-nav__link"
+                data-route="dashboard"
+                >Dashboard</a
+              >
+            </li>
+            <li class="kn-nav__item">
+              <a href="#/saved" class="kn-nav__link" data-route="saved"
+                >Saved</a
+              >
+            </li>
+            <li class="kn-nav__item">
+              <a href="#/digest" class="kn-nav__link" data-route="digest"
+                >Digest</a
+              >
+            </li>
+            <li class="kn-nav__item">
+              <a href="#/settings" class="kn-nav__link" data-route="settings"
+                >Settings</a
+              >
+            </li>
+            <li class="kn-nav__item">
+              <a href="#/proof" class="kn-nav__link" data-route="proof"
+                >Proof</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="kn-topbar__section kn-topbar__section--right">
+        <span class="kn-badge kn-badge--inprogress">In Progress</span>
+      </div>
+    </header>
+
+    <!-- Page Wrapper -->
+    <main class="kn-page">
+      <!-- Context Header -->
+      <section class="kn-context">
+        <h1 class="kn-context__title">
+          Job Notification Tracker
+        </h1>
+        <p class="kn-context__subtitle">
+          Navigate between high-level sections. Each page will be built in the
+          next step.
+        </p>
+      </section>
+
+      <!-- Main Layout: Primary Workspace + Secondary Panel -->
+      <section class="kn-layout">
+        <!-- Primary Workspace (70%) -->
+        <section class="kn-primary">
+          <article class="kn-card">
+            <div class="kn-card__body" id="route-root"></div>
+          </article>
+        </section>
+
+        <!-- Secondary Panel (30%) -->
+        <aside class="kn-secondary">
+          <article class="kn-card">
+            <header class="kn-card__header">
+              <h2 class="kn-card__title">Step guidance</h2>
+              <p class="kn-card__subtitle">
+                Keep this panel calm and predictable so builders always know
+                where to look for help.
+              </p>
+            </header>
+
+            <div class="kn-card__body">
+              <section class="kn-secondary__section">
+                <h3 class="kn-secondary__title">What this step does</h3>
+                <p class="kn-secondary__copy">
+                  This step shapes the shell of your workspace: where content
+                  lives, how it is spaced, and how secondary information is
+                  positioned. Do not attach business rules or data flows here.
+                </p>
+              </section>
+
+              <section class="kn-secondary__section">
+                <h3 class="kn-secondary__title">Copyable prompt</h3>
+                <div class="kn-prompt">
+                  <pre class="kn-prompt__content">
+Define a calm, two-column layout:
+- Top bar with product name, step, and status
+- Serif context header with one-line subtext
+- 70% primary workspace card
+- 30% secondary guidance panel
+- Proof footer with four required checkboxes
+                  </pre>
+                  <button class="kn-button kn-button--secondary kn-prompt__copy">
+                    Copy
+                  </button>
+                </div>
+              </section>
+
+              <section class="kn-secondary__section">
+                <h3 class="kn-secondary__title">Actions</h3>
+                <div class="kn-secondary__actions">
+                  <button class="kn-button kn-button--primary">
+                    Build in Lovable
+                  </button>
+                  <button class="kn-button kn-button--secondary">
+                    It Worked
+                  </button>
+                  <button class="kn-button kn-button--secondary">
+                    Error
+                  </button>
+                  <button class="kn-button kn-button--secondary">
+                    Add Screenshot
+                  </button>
+                </div>
+              </section>
+            </div>
+          </article>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Proof Footer -->
+    <footer class="kn-proof">
+      <div class="kn-proof__inner">
+        <div class="kn-proof__label">
+          <span class="kn-proof__title">Proof of completion</span>
+          <span class="kn-proof__subtitle">
+            Provide evidence for each checklist item before marking it complete.
+          </span>
+        </div>
+        <div class="kn-proof__items">
+          <div class="kn-proof__item">
+            <label class="kn-proof__row">
+              <input type="checkbox" class="kn-proof__checkbox" />
+              <span class="kn-proof__text">UI Built</span>
+            </label>
+            <input
+              class="kn-input kn-proof__input"
+              type="text"
+              placeholder="Link or note confirming the UI shell exists."
+            />
+          </div>
+          <div class="kn-proof__item">
+            <label class="kn-proof__row">
+              <input type="checkbox" class="kn-proof__checkbox" />
+              <span class="kn-proof__text">Logic Working</span>
+            </label>
+            <input
+              class="kn-input kn-proof__input"
+              type="text"
+              placeholder="Describe or link to evidence that the intended logic works."
+            />
+          </div>
+          <div class="kn-proof__item">
+            <label class="kn-proof__row">
+              <input type="checkbox" class="kn-proof__checkbox" />
+              <span class="kn-proof__text">Test Passed</span>
+            </label>
+            <input
+              class="kn-input kn-proof__input"
+              type="text"
+              placeholder="Reference a test run, CI job, or manual checklist."
+            />
+          </div>
+          <div class="kn-proof__item">
+            <label class="kn-proof__row">
+              <input type="checkbox" class="kn-proof__checkbox" />
+              <span class="kn-proof__text">Deployed</span>
+            </label>
+            <input
+              class="kn-input kn-proof__input"
+              type="text"
+              placeholder="Environment and timestamp for the deployed state."
+            />
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>
+
